@@ -9,29 +9,22 @@
 
 ## Installation
 
-Builder l'application :
+Builder l'application (front yarn + gulp, puis backend Maven, dans Docker) :
 
 <pre>
-	npm install
-	gulp build
-	gradle clean install
+	./build.sh init clean install
 </pre>
 
-Puis l'ajouter à la liste des applications à installer dans le springboard dans le fichier build.gradle. Ensuite, rebuilder le springboard :
+Puis l'ajouter à la liste des applications à installer dans le springboard :
+
+* `build.gradle` : `deployment "fr.wseduc:pages:$pagesVersion:deployment"`
+* `gradle.properties` : `pagesVersion=[VERSION]`
+
+Ensuite, régénérer la configuration et relancer le springboard (depuis le dossier du springboard) :
 
 <pre>
-	gradle clean init
-	gradle generateTestConf
-</pre>
-
-Enfin, lancer le springboard. Sous windows :
-<pre>
-	run.bat
-</pre>
-
-Sous Mac/Linux :
-<pre>
-	sh run.sh
+	./build.sh generateConf
+	./build.sh stop run
 </pre>
 
 ## Structure générale
