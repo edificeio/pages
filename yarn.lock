@@ -478,7 +478,7 @@ awesome-typescript-loader@^3.2.1:
     mkdirp "^0.5.1"
     source-map-support "^0.5.3"
 
-axios@^0.15.2, axios@^0.15.3:
+axios@^0.15.3:
   version "0.15.3"
   resolved "https://registry.yarnpkg.com/axios/-/axios-0.15.3.tgz#2c9d638b2e191a08ea1d6cc988eadd6ba5bdc053"
   integrity sha512-w3/VNaraEcDri16lbemQWQGKfaFk9O0IZkzKlLeF5r6WWDv9TkcXkP+MWkRK8FbxwfozY/liI+qtvhV295t3HQ==
@@ -1637,26 +1637,15 @@ enhanced-resolve@~0.9.0:
     memory-fs "^0.2.0"
     tapable "^0.1.8"
 
-entcore-toolkit@2.0.0-dev.3:
-  version "2.0.0-dev.3"
-  resolved "https://registry.yarnpkg.com/entcore-toolkit/-/entcore-toolkit-2.0.0-dev.3.tgz#1e64ab8f231a04114b35ec9f1c5853cb36b6e1b7"
-  integrity sha512-l9kzMF8xfP5Z9qSLGEqoE2R8JNJZzZNQc2AFLCS+2IDhvmpPnN3XoTSPIPPQ98iFnS8pGQCfgm9P4jvl44j9+A==
+"entcore-toolkit@npm:@edifice.io/toolkit@dev":
+  version "2.0.0-dev.7"
+  resolved "https://maven.opendigitaleducation.com/repository/npm-edifice/@edifice.io/toolkit/-/toolkit-2.0.0-dev.7.tgz#8b9052332be4f77d237ee607f9d4c1e3bb6825dd"
+  integrity sha512-hBl1PJ8RGHch7K3+ZpSK8zNlCNcs1fOoOFvYZ/ylQwFXRivIjLkoNnqABAchHZSrjWLTXz0FgIJ99Rl1e3uNmw==
 
-entcore-toolkit@^1.0.0:
-  version "1.2.0"
-  resolved "https://registry.yarnpkg.com/entcore-toolkit/-/entcore-toolkit-1.2.0.tgz#01ca517b0193db7917e6fcfe0d3cc7ff0756fb7f"
-  integrity sha512-xyZBu6lQMLKfTiZIR3bkEgp58NwTR7NO4kqUOpeMk7BFvHUXUMGEfj0y/61S0Nv4RD3wVzabe6aXcV3P0A+UiQ==
-  dependencies:
-    axios "^0.15.2"
-    core-js "2.4.1"
-    lodash "^4.17.1"
-    merge2 "^1.0.3"
-    typescript "2.1.1"
-
-entcore@dev:
-  version "4.8.19-dev.202609031552"
-  resolved "https://registry.yarnpkg.com/entcore/-/entcore-4.8.19-dev.202609031552.tgz#a677c8c6af32297a9225e431194704027443d241"
-  integrity sha512-HHWeF5RUm4LvBqazPKMYmJRu4faP1W94GoW7zVK/eUO4DfbbcYQzWkllBTXp2GRAwvNiPj16sLiZMvUzaRtC/A==
+"entcore@npm:@edifice.io/infra-front@dev":
+  version "4.8.23-dev.202612151033"
+  resolved "https://maven.opendigitaleducation.com/repository/npm-edifice/@edifice.io/infra-front/-/infra-front-4.8.23-dev.202612151033.tgz#490e30c8b15d48a8b411beac155c1df5f8ebe3ec"
+  integrity sha512-vLyUhF4zAka4jqeGqEMKcI0BluIGFQJphxjq6HSmROW1F3cJiHzT57aH+xtQbGvOIMh07PpJef4Xjdl5VMB5Og==
   dependencies:
     angular "1.8.3"
     angular-route "1.8.3"
@@ -1666,7 +1655,7 @@ entcore@dev:
     conventional-changelog "3.0.6"
     conventional-changelog-cli "2.0.12"
     core-js "^2.4.1"
-    entcore-toolkit "^1.0.0"
+    entcore-toolkit "npm:@edifice.io/toolkit@dev"
     gulp "^4.0.2"
     gulp-rename "^2.0.0"
     gulp-watch "^5.0.1"
@@ -3406,7 +3395,7 @@ lodash.templatesettings@^4.0.0:
   dependencies:
     lodash._reinterpolate "^3.0.0"
 
-lodash@^4.17.1, lodash@^4.17.14, lodash@^4.17.4:
+lodash@^4.17.14, lodash@^4.17.4:
   version "4.17.21"
   resolved "https://registry.npmjs.org/lodash/-/lodash-4.17.21.tgz"
   integrity sha512-v2kDEe57lecTulaDIuNTPy3Ry4gLGJ6Z1O3vE1krgXZNrsQ+LFTGHVxVjcXPs17LhbZVGedAJv8XZ1tvj5FvSg==
@@ -3621,7 +3610,7 @@ merge2@1.1.0:
   resolved "https://registry.npmjs.org/merge2/-/merge2-1.1.0.tgz"
   integrity sha512-oVV8fMViwrQmbeKHBWQQaOBs59LxbGf57N+DtvCtjSlGo+OJEz1QisKYARmU8qxEhTi27HsVwDFqHReyWeuo3w==
 
-merge2@^1.0.2, merge2@^1.0.3:
+merge2@^1.0.2:
   version "1.4.1"
   resolved "https://registry.yarnpkg.com/merge2/-/merge2-1.4.1.tgz#4368892f885e907455a6fd7dc55c0c9d404990ae"
   integrity sha512-8q7VEgMJW4J8tcfVPy8g09NcQwZdbwFEqhe/WZkoIzjn/3TGDwtOCYtXGxA3O8tPzpczCCDgv+P2P5y00ZJOOg==
@@ -5448,11 +5437,6 @@ typedarray@^0.0.6:
   version "0.0.6"
   resolved "https://registry.npmjs.org/typedarray/-/typedarray-0.0.6.tgz"
   integrity sha512-/aCDEGatGvZ2BIk+HmLf4ifCJFwvKFNb9/JeZPMulfgFracn9QFcAf5GO8B/mweUjSoblS5In0cWhqpfs/5PQA==
-
-typescript@2.1.1:
-  version "2.1.1"
-  resolved "https://registry.npmjs.org/typescript/-/typescript-2.1.1.tgz"
-  integrity sha512-BUQIyoprrW/20drNowXsbbxnCpMhmcXwJW1FpvabWa5U4pXMRNDF3Bj4TPYmhNNkIXqmWmBa02e/8O24Z6UVMA==
 
 typescript@2.4.1:
   version "2.4.1"
